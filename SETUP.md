@@ -1,17 +1,20 @@
 # 总安装说明
 
-这个仓库按小红书笔记拆成多个模块。不要一上来整包覆盖你的 vault；建议按模块迁移。
+本仓库按**已发布**的小红书篇目拆模块。不要整包覆盖 vault；按篇迁移。
 
-## 推荐顺序
+## 第 2 篇（当前唯一模块）
 
-1. 先看 `notes/02-researchtrack-workbench/`：建立项目文件夹、ResearchTrack、下一节点、工作台。
-2. 等多项目系统跑起来后，再看 `notes/03-assistant-capture/`：启用小助理收件箱、手机 drop、hooks。
+入口：[notes/02-researchtrack-workbench/](notes/02-researchtrack-workbench/)
 
-## 通用边界
+建议顺序：
 
-`shared/AGENTS.md` 是可选的 vault 级规则参考。你可以把其中与你工作流相关的章节合并进自己 vault 根目录的 `AGENTS.md`。
+1. 读该文件夹 `README.md` 与 `examples/00_ResearchTrack.example.md`
+2. 用 `prompts/迁移口令.md` 对 Cursor / Codex 说明你的 vault 结构
+3. 先在一个项目上试点 ResearchTrack + 下一节点 + 工作台汇总
 
-核心原则：
+## 通用边界（可选）
+
+[shared/AGENTS.md](../shared/AGENTS.md) 可合并进 vault 根。核心原则：
 
 ```text
 AI 可以先读、先列建议、先给迁移方案；
@@ -20,8 +23,7 @@ AI 可以先读、先列建议、先给迁移方案；
 
 ## 不建议
 
-- 不建议直接覆盖已有 `AGENTS.md`
-- 不建议直接覆盖已有 `0 工作流/`
-- 不建议一口气让 AI 重构全库
+- 直接覆盖已有 `AGENTS.md` 或 `0 工作流/`
+- 一口气让 AI 重构全库
 
-更稳的方式是：选一个模块、选一个项目、小范围试点，跑通后再扩展。
+更稳：选一个模块、一个项目、小范围试点，跑通后再扩展。
